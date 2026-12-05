@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+c2efbc71ac5b327e309622847a51a6f370b301758f24e673dff1ecb930ff5cfb  Theorems/JoubertTheorem/A.lean
+6be01c443f98a550a2d0ede4d6c7b7a5a5e0dcb9d47c14677ac0fd9971d01d48  Theorems/JoubertTheorem/B.lean
+53caf71635274018d6852abfc7b790ce922f89f7f4fafd3b4652a2ee12505700  Theorems/JoubertTheorem/Equiv.lean
